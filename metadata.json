@@ -1,0 +1,6 @@
+{
+  "name": "Premium Fashion Boutique",
+  "description": "Інтернет-магазин преміального одягу з інтегрованим кошиком, зручним пошуком за категоріями, брендами Maison Margiela, Balenciaga та іншими, онлайн-оплатою та графіком роботи 24/7.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
